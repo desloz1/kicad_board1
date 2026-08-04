@@ -1,0 +1,8 @@
+(sym_lib_table
+	(lib (name "board1")
+		(type "KiCad")
+		(uri "${KIPRJMOD}/kicad_board1.kicad_sym")
+		(options "")
+		(descr "Local Arduino-style board symbols")
+	)
+)
