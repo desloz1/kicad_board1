@@ -1,7 +1,6 @@
 (kicad_symbol_lib
 	(version 20211014)
 	(generator "copilot")
-	(generator_version "GPT-5.4 mini")
 	(symbol "ATMEGA328P_AU"
 		(pin_numbers hide)
 		(pin_names (offset 0.254))

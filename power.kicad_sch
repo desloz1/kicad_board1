@@ -1,7 +1,6 @@
 (kicad_sch
 	(version 20211014)
 	(generator "copilot")
-	(generator_version "GPT-5.4 mini")
 	(uuid "4d8f5a4b-2e54-4bc5-9cb0-0f0f00001001")
 	(paper "A4")
 	(title_block

@@ -1,0 +1,31 @@
+* board1_simplified.cir
+* Simplified SPICE testbench for the KiCad board design.
+* Intended for LTspice and PSpice as a basic power/USB/reset/crystal sanity check.
+
+* Power input and regulator decoupling
+VUSB VIN 0 DC 5
+RIN VIN 5V 0.05
+C1 5V 0 10u
+C2 5V 0 100n
+C3 5V 0 100n
+
+* USB data lines (pull-down network)
+RDP USB_DP 0 5.1k
+RDM USB_DM 0 5.1k
+
+* Reset pulse (button equivalent)
+RRESET RESET 0 10k
+VRESET RESET 0 PULSE(0 5 0 1u 1u 5m 10m)
+
+* Crystal oscillator network
+CXTAL1 XTAL1 0 22p
+CXTAL2 XTAL2 0 22p
+VXTAL XTAL1 XTAL2 SIN(0 1 16Meg)
+
+* Serial-interface monitoring nodes
+RTX TXD 0 1k
+RRX RXD 0 1k
+RDTR DTR 0 1k
+
+.tran 0 20m 0 100u
+.end
