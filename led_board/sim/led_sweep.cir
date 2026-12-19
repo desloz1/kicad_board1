@@ -1,0 +1,7 @@
+LED indicator 5V - supply sweep 0..5.5 V
+.include ../led_board.cir
+.control
+dc V1 0 5.5 0.02
+wrdata led_sweep.dat v(/vin) i(v1) v(/d1a) v(/d2k)
+.endc
+.end

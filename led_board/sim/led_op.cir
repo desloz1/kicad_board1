@@ -1,0 +1,9 @@
+LED indicator 5V - DC operating point (ngspice)
+.include ../led_board.cir
+* KiCad node names: /VIN  /D2K  /D1A  GND (ngspice maps gnd to node 0)
+.control
+op
+print v(/vin) i(v1) @d1[id] @d2[id] v(/d2k) v(/d1a)
+wrdata led_op.dat v(/vin) i(v1) v(/d2k) v(/d1a)
+.endc
+.end

@@ -1,0 +1,7 @@
+LED indicator 5V - reverse polarity check (D2 blocks)
+.include ../led_board.cir
+.control
+dc V1 -5 0 0.1
+wrdata led_reverse.dat v(/vin) i(v1) v(/d1a) v(/d2k)
+.endc
+.end

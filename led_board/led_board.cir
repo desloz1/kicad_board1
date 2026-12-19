@@ -1,0 +1,16 @@
+.title KiCad schematic
+.model __D1 D
++           is=1e-20
++           rs=4.7
++           n=1.8
++           cjo=10p
+.model __D2 D
++           is=2.52n
++           rs=0.568
++           n=1.752
++           cjo=4p
+R1 /D2K /D1A 220
+D1 /D1A GND __D1
+V1 /VIN GND DC 5 
+D2 /VIN /D2K __D2
+.end

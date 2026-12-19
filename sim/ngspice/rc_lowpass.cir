@@ -1,0 +1,14 @@
+* Filtro RC passa-baixa - analise transiente
+* R = 1k, C = 100n  ->  fc = 1/(2*pi*R*C) ~= 1.59 kHz
+V1 in 0 SIN(0 1 1k)
+R1 in out 1k
+C1 out 0 100n
+
+.control
+set wr_singlescale
+set wr_vecnames
+tran 10u 5m
+wrdata rc_lowpass.dat v(in) v(out)
+.endc
+
+.end
